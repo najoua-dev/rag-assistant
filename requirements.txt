@@ -1,0 +1,7 @@
+streamlit
+ollama
+docling
+faiss-cpu
+numpy
+scikit-learn
+langchain-text-splitters
